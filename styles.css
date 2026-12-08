@@ -139,6 +139,34 @@ body {
   object-fit: contain;
 }
 
+/* About: interdisciplinary research note under Research Focus */
+.interdisciplinary {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  margin: 1.25rem 0 0.5rem;
+  padding: 0.9rem 1.2rem;
+  background: rgba(255, 255, 255, 0.7);
+  border-left: 4px solid #bb261a;
+  border-radius: 6px;
+}
+.interdisciplinary-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-top: 0.1rem;
+  border-radius: 50%;
+  background: #bb261a;
+  color: white;
+}
+.interdisciplinary p {
+  margin: 0;
+  line-height: 1.5;
+}
+
 /* Publications: topic filter and tags */
 .topic-filter {
   display: flex;
